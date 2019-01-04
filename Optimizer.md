@@ -28,4 +28,16 @@ Network의 각 층이나 Activation마다 Input의 distribution이 달라지는 
 
 ### Adagrad
 지금까지 많이 변화하지 않은 변수들은 step size를 크게 하고, 많이 변화한 친구들은 step size를 작게하자. 각각의 변수마다 step size를 다르게 해서, 세밀한 조정이 필요한 애는 세밀하게, 아닌 애들은 빠르게 움직이도록 설정. 근데 제곱한 값을 넣어주기 때문에 step size가 너무 줄어들어, 거의 움직이지 않게 되는 문제도 있다.
-[http://shuuki4.github.io/deep%20learning/2016/05/20/Gradient-Descent-Algorithm-Overview.html](http://shuuki4.github.io/deep%20learning/2016/05/20/Gradient-Descent-Algorithm-Overview.html)
+[http://shuuki4.github.io/deep%20learning/2016/05/20/Gradient-Descent-Algorithm-Overview.html](http://shuuki4.github.io/deep%20learning/2016/05/20/Gradient-Descent-Algorithm-Overview.html)  
+
+### RMSProp
+Adagrad의 단점을 해결하기 위해. G가 무한정 커지지 않으면서, 최근 변화량의 변수간 상대적인 크기 차이를 유지가 가능하다.
+[http://shuuki4.github.io/deep%20learning/2016/05/20/Gradient-Descent-Algorithm-Overview.html](http://shuuki4.github.io/deep%20learning/2016/05/20/Gradient-Descent-Algorithm-Overview.html) 
+
+### Adam
+RMSProp + Momentum. Momentum처럼 지금까지의 기울기 지수평균을 저장하고, RMSProp처럼 기울기의 제곱값의 지수평균을 저장한다. 
+[http://shuuki4.github.io/deep%20learning/2016/05/20/Gradient-Descent-Algorithm-Overview.html](http://shuuki4.github.io/deep%20learning/2016/05/20/Gradient-Descent-Algorithm-Overview.html) 
+
+그냥 Adam 쓰면 되지 않을까 싶은데요..  
+  
+
