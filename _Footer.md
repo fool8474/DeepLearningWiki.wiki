@@ -1,1 +1,1 @@
-good
+참여자 : fool8474 & AI_MD
