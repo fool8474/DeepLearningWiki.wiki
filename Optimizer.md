@@ -25,3 +25,7 @@ ReLU를 보완. 음수를 적게나마 보존할 수 있도록 한다.
 ### Internal Covariance Shift
 Network의 각 층이나 Activation마다 Input의 distribution이 달라지는 문제. Whitening의 필요. 그러나 이것의 효율이 나빠, Batch Normalization을 통해 해결하였다.  
 [https://shuuki4.wordpress.com/2016/01/13/batch-normalization-%EC%84%A4%EB%AA%85-%EB%B0%8F-%EA%B5%AC%ED%98%84/](https://shuuki4.wordpress.com/2016/01/13/batch-normalization-%EC%84%A4%EB%AA%85-%EB%B0%8F-%EA%B5%AC%ED%98%84/)  
+
+### Adagrad
+지금까지 많이 변화하지 않은 변수들은 step size를 크게 하고, 많이 변화한 친구들은 step size를 작게하자. 각각의 변수마다 step size를 다르게 해서, 세밀한 조정이 필요한 애는 세밀하게, 아닌 애들은 빠르게 움직이도록 설정. 근데 제곱한 값을 넣어주기 때문에 step size가 너무 줄어들어, 거의 움직이지 않게 되는 문제도 있다.
+[http://shuuki4.github.io/deep%20learning/2016/05/20/Gradient-Descent-Algorithm-Overview.html](http://shuuki4.github.io/deep%20learning/2016/05/20/Gradient-Descent-Algorithm-Overview.html)
