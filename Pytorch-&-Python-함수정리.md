@@ -5,5 +5,5 @@ gpu 사용 가능시 cuda로, 아닐시 cpu로 설정되어, 연산시 .to(devic
 
 ### enumerate(x)  
 for문에 사용하면, 인덱스와 해당 원소의 값을 반환합니다.  
-ex) for (images, labels) in enumerate(train_loader) :  
--> [0,30], [1,25], [2,32], [3, 40] ...  
+ex) for i, (images, labels) in enumerate(train_loader) :  
+-> 0,[이미지0,라벨0], 1,[이미지1,라벨1], 2,[이미지2,라벨2], 3,[이미지3,라벨3] ...  
