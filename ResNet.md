@@ -10,5 +10,10 @@ https://kangbk0120.github.io/articles/2018-01/identity-mapping-in-deep-resnet
 
 ### Shortcut_Connection
 Gradient가 잘 흐를 수 있도록 Connection을 Skip하는 것. 이전 Step의 Gradient를 좀 더 잘 흐르게 만드려는 Long Term Short Memory(LSTM) 철학과 본질적으로 비슷하다.
-![fse3ntq](https://user-images.githubusercontent.com/28250401/50749995-c9f90000-1285-11e9-8430-cd8d76b7632e.png)
+![fse3ntq](https://user-images.githubusercontent.com/28250401/50749995-c9f90000-1285-11e9-8430-cd8d76b7632e.png)  
+
+### pre-Activation
+addtion 이후에 ReLU를 취하던 부분을 제거하여 activation에 의해 zero-out되는 element를 줄여두었다는 것입니다??  
+![image](https://user-images.githubusercontent.com/28250401/50750156-dcc00480-1286-11e9-8451-782d01e3568e.png)
+![image](https://user-images.githubusercontent.com/28250401/50750139-cc0f8e80-1286-11e9-926f-8329c9dd5bb7.png)
 
