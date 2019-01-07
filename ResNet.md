@@ -18,3 +18,6 @@ fully pre-Activation이 가장 효과가 좋으나, 이것은 깊은 레이어�
 ![image](https://user-images.githubusercontent.com/28250401/50750156-dcc00480-1286-11e9-8451-782d01e3568e.png)
 ![image](https://user-images.githubusercontent.com/28250401/50750139-cc0f8e80-1286-11e9-926f-8329c9dd5bb7.png)
 
+### BottleNeck
+
+
