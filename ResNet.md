@@ -19,5 +19,12 @@ fully pre-Activation이 가장 효과가 좋으나, 이것은 깊은 레이어�
 ![image](https://user-images.githubusercontent.com/28250401/50750139-cc0f8e80-1286-11e9-926f-8329c9dd5bb7.png)
 
 ### BottleNeck
+3*3 conv 2개를 사용하기보다 1*1 conv와 3*3 conv 다시 차원을 맞춰주기 위한 1*1 conv 구조를 사용하는 편이 연산에 쓰이는 파라미터 갯수가 줄어드므로 속도가 빠르다. 
+![bottleneck](https://user-images.githubusercontent.com/15685053/50767215-5247c700-12bf-11e9-88a1-39769527e762.PNG)
 
-
+참고 
+https://m.blog.naver.com/PostView.nhn?blogId=laonple&logNo=220764986252&proxyReferer=https%3A%2F%2Fwww.google.com%2F
+https://www.edwith.org/deeplearningchoi/lecture/15296/
+해당강의.계산하는 과정 나옴 왜 파라미터 갯수가 적어지는지!! 
+구글 인셉션 모델 참고...
+https://norman3.github.io/papers/docs/google_inception.html
