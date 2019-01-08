@@ -14,3 +14,7 @@ CNN의 최종단에는 fully-connected neural network이 없는데, 이는 overf
 ![image](https://user-images.githubusercontent.com/28250401/50816826-20893b80-1365-11e9-9e25-aeb0aa3ef273.png)  
 c2개수 4, c3개수 2일때의 가정. 1x1 conv는 이와 같이 표현되고, 차원이 절감됨을 볼 수 있다. 이렇게 NIN의 MLP와 결합하게 되면 비선형적 함수를 더 잘 만들 수 있게 된다.  
  
+### inception V3 -inceptionC
+3단의 3*3을 7*7 한개로 분리할 수 있는데, 여기서 1*7 7*1 각각conv 연산시켜준다. 
+
+https://laonple.blog.me/220710707354
