@@ -2,7 +2,7 @@
 [https://kangbk0120.github.io/articles/2018-01/inception-googlenet-review](https://kangbk0120.github.io/articles/2018-01/inception-googlenet-review)  
 [http://blog.naver.com/laonple/220692793375](http://blog.naver.com/laonple/220692793375)   
 [https://www.edwith.org/deeplearningai4/lecture/34925/](https://www.edwith.org/deeplearningai4/lecture/34925/)  
-[https://norman3.github.io/papers/docs/google_inception.html](https://norman3.github.io/papers/docs/google_inception.html) Inception 버전별 특징이 나와있다.  
+[https://norman3.github.io/papers/docs/google_inception.html](https://norman3.github.io/papers/docs/google_inception.html) Inception 버전별 특징이 나와있다. 정리가 잘 되어있음
 
 ### NIN
 Network In Network. non-linear한 성질을 갖는 feature 추출에 어려움을 갖는 Convolutional layer. 따라서 local receptive field 안에서 좀 더 feature를 잘 추출해낼 수 있도록 micro neural network를 설계. MLP를 사용하여 feature의 추출을 한다.  
