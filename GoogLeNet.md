@@ -27,7 +27,7 @@ c2개수 4, c3개수 2일때의 가정. 1x1 conv는 이와 같이 표현되고, 
 
 ### inception V3
 V2의 변형. 모델 구조는 바뀌지 않아 사실상 V2++라고 봐도 됨. 아래는 V2에 이것저것 한 것을 표로 정리한 것이다.  
-![image](https://user-images.githubusercontent.com/28250401/50879034-c0ee6700-141c-11e9-96ee- ebf1988b2eeb.png)  
+![image](https://user-images.githubusercontent.com/28250401/50879702-2f342900-141f-11e9-92dc-dc676029711c.png)  
 **RMSProp**은 Optimizer의 변경.  
 **Label Smoothing**은 one-hot encoding이 아닌, 0인 레이블에 대해서도 작은 e의 값을 배분해 주는 것.  
 **Factorized 7-7**은 conv 7x7레이어를 (3x3) - (3x3)으로 만들어 준 것.  
