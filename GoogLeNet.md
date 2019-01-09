@@ -1,8 +1,9 @@
 ### 참고
-[https://kangbk0120.github.io/articles/2018-01/inception-googlenet-review](https://kangbk0120.github.io/articles/2018-01/inception-googlenet-review)  
-[http://blog.naver.com/laonple/220692793375](http://blog.naver.com/laonple/220692793375)   
-[https://www.edwith.org/deeplearningai4/lecture/34925/](https://www.edwith.org/deeplearningai4/lecture/34925/)  
-[https://norman3.github.io/papers/docs/google_inception.html](https://norman3.github.io/papers/docs/google_inception.html) Inception 버전별 특징이 나와있다. 정리가 잘 되어있음
+https://kangbk0120.github.io/articles/2018-01/inception-googlenet-review  
+http://blog.naver.com/laonple/220692793375  
+https://www.edwith.org/deeplearningai4/lecture/34925/  
+https://laonple.blog.me/220710707354  
+https://norman3.github.io/papers/docs/google_inception.html  Inception 버전별 특징이 나와있다. 정리가 잘 되어있음
 
 ### NIN
 Network In Network. non-linear한 성질을 갖는 feature 추출에 어려움을 갖는 Convolutional layer. 따라서 local receptive field 안에서 좀 더 feature를 잘 추출해낼 수 있도록 micro neural network를 설계. MLP를 사용하여 feature의 추출을 한다.  
@@ -37,9 +38,14 @@ V2의 변형. 모델 구조는 바뀌지 않아 사실상 V2++라고 봐도 됨.
 ### inception V4 & inception Resnet
 ResNet을 Inception에 붙이기 위한 시도. (ResNet은 위키의 ResNet 문서 참조)  
 따라서 이것을 정의한 논문은 Inc V4, Inc-Resnet 모두 다루고 있다.  
+아래는 Inception V4이다.  
 ![image](https://user-images.githubusercontent.com/28250401/50879173-5853ba00-141d-11e9-9fc4-f7f6a50abd16.png)  
+그리고 이것은 Stem 영역이다.  
+![image](https://user-images.githubusercontent.com/28250401/50879340-f051a380-141d-11e9-811d-b6b784a84e08.png)
+V4는 V3의 앞단을 수정하였고 (Stem 영역), 4,7,3 Incepction(A,B,C)는 입출력 크기의 변화가 없으며, 크기 변화는 Reduction-A,B에서 이뤄진다. 결국 새로운 지식보다는, 이것저것 V3에서 응용했다고 보면 될듯.  
 
+그럼 Inception-Resnet은 뭐냐,  
+Inception V3에 Resnet 적용 > Inception-Resnet v1  
+Inception V4에 Resnet 적용 > Inception-Resnet v2  
+이다.  
 
-### inception Res
-
-https://laonple.blog.me/220710707354
