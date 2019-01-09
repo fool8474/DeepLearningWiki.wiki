@@ -41,7 +41,7 @@ ResNet을 Inception에 붙이기 위한 시도. (ResNet은 위키의 ResNet 문�
 아래는 Inception V4이다.  
 ![image](https://user-images.githubusercontent.com/28250401/50879173-5853ba00-141d-11e9-9fc4-f7f6a50abd16.png)  
 그리고 이것은 Stem 영역이다.  
-![image](https://user-images.githubusercontent.com/28250401/50879340-f051a380-141d-11e9-811d-b6b784a84e08.png)
+![image](https://user-images.githubusercontent.com/28250401/50879340-f051a380-141d-11e9-811d-b6b784a84e08.png)  
 V4는 V3의 앞단을 수정하였고 (Stem 영역), 4,7,3 Incepction(A,B,C)는 입출력 크기의 변화가 없으며, 크기 변화는 Reduction-A,B에서 이뤄진다. 결국 새로운 지식보다는, 이것저것 V3에서 응용했다고 보면 될듯.  
 
 그럼 Inception-Resnet은 뭐냐,  
