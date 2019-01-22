@@ -12,4 +12,9 @@ http://hugrypiggykim.com/2018/09/07/variational-autoencoder%EC%99%80-elboevidenc
 https://www.slideshare.net/ssuser06e0c5/variational-autoencoder-76552518
 
 http://nolsigan.com/blog/what-is-variational-autoencoder/
+
+확률추론 직관적 이해는
+https://www.edwith.org/machinelearning1_17/lecture/10575/
+참고
+
 -
