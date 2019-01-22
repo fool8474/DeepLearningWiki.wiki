@@ -10,3 +10,6 @@ http://hugrypiggykim.com/2018/09/07/variational-autoencoder%EC%99%80-elboevidenc
 -VAE와 LOSS함수에 쓰이는 ELBO
 
 https://www.slideshare.net/ssuser06e0c5/variational-autoencoder-76552518
+
+http://nolsigan.com/blog/what-is-variational-autoencoder/
+-
