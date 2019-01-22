@@ -1,0 +1,12 @@
+Variational Autoencoder 
+
+https://www.youtube.com/watch?v=o_peo6U7IRM
+오토인코더의 모든것 VAE를 이해하기위한 사전 배경지식 설명과 VAE~GAN까지 쭉 다룸
+
+http://jaejunyoo.blogspot.com/2017/04/auto-encoding-variational-bayes-vae-1.html
+-VAE 설명
+
+http://hugrypiggykim.com/2018/09/07/variational-autoencoder%EC%99%80-elboevidence-lower-bound/
+-VAE와 LOSS함수에 쓰이는 ELBO
+
+https://www.slideshare.net/ssuser06e0c5/variational-autoencoder-76552518
